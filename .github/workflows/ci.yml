@@ -23,3 +23,5 @@ jobs:
       # Run before any package installation so validation cannot rely on the
       # runner's ambient Python environment.
       - run: PYTHON_BIN=python bash scripts/validate.sh
+      - name: Run tests
+        run: python -m pytest
